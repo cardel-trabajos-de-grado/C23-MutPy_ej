@@ -9,12 +9,12 @@ Un ejemplo más complejo del uso de MutPy-Pynguin: pruebas de mutación sobre fu
 | Director | Carlos Andrés Delgado Saavedra |
 | Universidad y programa | Universidad del Valle, sede Tuluá. Ingeniería de Sistemas |
 | Año | 2025 |
-| Repositorios del trabajo | [cors_cfg_security](https://github.com/cardel-trabajos-de-grado/C23-cors_cfg_security) (generador de mutantes), [DemoTG](https://github.com/cardel-trabajos-de-grado/C23-DemoTG) y [Prueba2](https://github.com/cardel-trabajos-de-grado/C23-Prueba2) (aplicaciones Flask con configuración de seguridad), [EJ_FlaskAPP](https://github.com/cardel-trabajos-de-grado/C23-EJ_FlaskAPP) (ejemplo de Flask), [MutPy_ej](https://github.com/cardel-trabajos-de-grado/C23-MutPy_ej) y [MutPy_SimpleTests](https://github.com/cardel-trabajos-de-grado/C23-MutPy_SimpleTests) (ejemplos con MutPy), [Pdf_TG](https://github.com/cardel-trabajos-de-grado/C23-Pdf_TG) (comparación de metodologías) |
+| Repositorios del trabajo | [cors_cfg_security](https://github.com/cardel-trabajos-de-grado/C23-cors_cfg_security) (generador de mutantes), [Prueba2](https://github.com/cardel-trabajos-de-grado/C23-Prueba2) (caso de estudio que cita el documento), [DemoTG](https://github.com/cardel-trabajos-de-grado/C23-DemoTG) (aplicación Flask con base de datos), [EJ_FlaskAPP](https://github.com/cardel-trabajos-de-grado/C23-EJ_FlaskAPP) (ejemplo de Flask), [MutPy_ej](https://github.com/cardel-trabajos-de-grado/C23-MutPy_ej) y [MutPy_SimpleTests](https://github.com/cardel-trabajos-de-grado/C23-MutPy_SimpleTests) (ejemplos con MutPy), [Pdf_TG](https://github.com/cardel-trabajos-de-grado/C23-Pdf_TG) (comparación de metodologías) |
 | Repositorio original | [HaroldMontanoHurtado/MutPy_ej](https://github.com/HaroldMontanoHurtado/MutPy_ej) |
 
 ## De qué trata
 
-El trabajo aplica pruebas de mutación a la configuración de seguridad de aplicaciones Flask. En este ejercicio, de 2024, los autores ensayaron la herramienta MutPy con código corriente. MutPy_SimpleTests trae el caso mínimo. Este repositorio agrega una base de datos, pruebas que dependen de ella y un reporte HTML ya generado.
+El trabajo aplica pruebas de mutación a la configuración de seguridad de aplicaciones Flask. En este ejercicio, de 2024, los autores ensayaron la herramienta MutPy con código corriente. Después la descartaron, según el documento, por su incompatibilidad con muchas dependencias de Python y Flask, y programaron sus propios operadores con el módulo `ast`. MutPy_SimpleTests trae el caso mínimo. Este repositorio agrega una base de datos, pruebas que dependen de ella y un reporte HTML ya generado.
 
 ## Cómo funciona
 
